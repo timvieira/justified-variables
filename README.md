@@ -107,6 +107,12 @@ gladly accepted.
 - top (⊤)  [Aliases for true and false; popular in logic programming]
   bot (⊥)
 
+- glb  [Order theory]
+  lub
+  inf
+  sup
+  lim
+
 - get  [Common in method names / prefixes]
   set/put
 
@@ -340,6 +346,9 @@ gladly accepted.
 
 - more
   less
+
+- join  [ ∨ ]
+  meet  [ ∧ ]
 
 - loud
   soft
